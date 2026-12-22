@@ -1,0 +1,153 @@
+{
+  "client_file": "game/csgo/bin/win64/client.dll",
+  "client_sha256": "edbc26e5cc465fd161cd5cd6f83c2ad2e6b549adc82b198431d2df671108c1df",
+  "client_file_size": 39175832,
+  "crc_source_abi": {
+    "size_bytes": 32,
+    "size_field_offset": 16,
+    "capacity_field_offset": 24,
+    "constructor_rva": "0x1483f0",
+    "setter_rva": "0x12354f0"
+  },
+  "uniqueness": "raw instruction matches, identical targets do not deduplicate",
+  "references": [
+    {
+      "name": "create_move",
+      "pattern": "client.dll:FFFFFFFF488D05*????????48890D????????+28~",
+      "match_rva": "0xee298",
+      "target_rva": "0xb605b0",
+      "raw_matches": 1
+    },
+    {
+      "name": "frame_stage_notify",
+      "pattern": "client.dll:48895C241848896C2420574883EC40488BF9",
+      "match_rva": "0xb67ed0",
+      "target_rva": "0xb67ed0",
+      "raw_matches": 1
+    },
+    {
+      "name": "csgo_input",
+      "pattern": "client.dll:84C0740C488D0D*????????E8????????",
+      "match_rva": "0xd0a037",
+      "target_rva": "0x2574560",
+      "raw_matches": 1
+    },
+    {
+      "name": "entity_list",
+      "pattern": "client.dll:4885C0480F45F08B5E7081FBFFFFFF000F84????????488B0D*????????8BFBC1EB0E",
+      "match_rva": "0xa099b2",
+      "target_rva": "0x23b46c8",
+      "raw_matches": 1
+    },
+    {
+      "name": "local_player_controller",
+      "pattern": "client.dll:48391D*????????7504B001",
+      "match_rva": "0x958ae9",
+      "target_rva": "0x2536300",
+      "raw_matches": 1
+    },
+    {
+      "name": "get_usercmd_base",
+      "pattern": "client.dll:4883EC28>E8????????8B8010590000",
+      "match_rva": "0x941a00",
+      "target_rva": "0x944840",
+      "raw_matches": 1
+    },
+    {
+      "name": "get_usercmd",
+      "pattern": "client.dll:40534883EC208BDAE8????????4C8BC0",
+      "match_rva": "0x9447b0",
+      "target_rva": "0x9447b0",
+      "raw_matches": 1
+    },
+    {
+      "name": "get_view_angles",
+      "pattern": "client.dll:8B0D????????8BD3>E8????????F20F1000",
+      "match_rva": "0xb0297d",
+      "target_rva": "0xb6ba70",
+      "raw_matches": 1
+    },
+    {
+      "name": "serialize_move_crc",
+      "pattern": "client.dll:48895C24??5556574883EC30498BC0488BFA488BF1488B09F6C103",
+      "match_rva": "0x12354f0",
+      "target_rva": "0x12354f0",
+      "raw_matches": 1
+    },
+    {
+      "name": "trace_ray",
+      "pattern": "client.dll:488954241048894C240855535657415441564157488DAC24F0DBFFFFB810250000E8????????482BE0",
+      "match_rva": "0xa19830",
+      "target_rva": "0xa19830",
+      "raw_matches": 1
+    },
+    {
+      "name": "trace_filter_set_collision",
+      "pattern": "client.dll:000041B800010000>E8????????4C397F38",
+      "match_rva": "0x8dc0f5",
+      "target_rva": "0x8bdac0",
+      "raw_matches": 1
+    },
+    {
+      "name": "game_trace_manager",
+      "pattern": "client.dll:488B0D*????????488D3452~",
+      "match_rva": "0x3b50d2",
+      "target_rva": "0x2544030",
+      "raw_matches": 1
+    },
+    {
+      "name": "subtick_move_alloc",
+      "pattern": "client.dll:488B54CA088D4101894708EB16488B0F>E8????????488BD0488BCF",
+      "match_rva": "0xb58c9c",
+      "target_rva": "0x4f8d00",
+      "raw_matches": 1
+    },
+    {
+      "name": "utl_vector_push",
+      "pattern": "client.dll:>E8????????4C8BD0458B4A10",
+      "match_rva": "0x14a22f",
+      "target_rva": "0x1235a40",
+      "raw_matches": 1
+    },
+    {
+      "name": "game_trace_manager_storage",
+      "pattern": "client.dll:488B0D*????????488D3452",
+      "match_rva": "0x3b50d2",
+      "target_rva": "0x2221b10",
+      "raw_matches": 1
+    }
+  ],
+  "gameplay_verified": false,
+  "trace_field_checks": [
+    {
+      "rva": "0x177bd4d",
+      "bytes": "664489adbb000000",
+      "previous_rva": "0x177a9dd"
+    },
+    {
+      "rva": "0x177bd7e",
+      "bytes": "488985b0000000",
+      "previous_rva": "0x177aa0e"
+    },
+    {
+      "rva": "0x9d2a87",
+      "bytes": "8983ac000000",
+      "previous_rva": "0x9d2a87"
+    },
+    {
+      "rva": "0x9d2a8d",
+      "bytes": "410fb646408883bb000000",
+      "previous_rva": "0x9d2a8d"
+    },
+    {
+      "rva": "0x360f71",
+      "bytes": "80b9bb00000000",
+      "previous_rva": "0x360f71"
+    },
+    {
+      "rva": "0x8e122b",
+      "bytes": "488bc14883c82084d2480f44c1",
+      "previous_rva": "0x8e122b"
+    }
+  ]
+}
